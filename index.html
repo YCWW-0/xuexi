@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>小轻学 - 启动</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui}
+body{background:#fff}
+.splash{
+  position:fixed;top:0;left:0;width:100vw;height:100vh;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  background:#fcfcff;z-index:999
+}
+.logo{
+  width:90px;height:90px;background:#ffe6f2;border-radius:28px;
+  animation:bounce 1.2s ease
+}
+.appname{
+  margin-top:20px;font-size:28px;color:#444;
+  opacity:0;animation:fadeIn 0.6s ease 0.6s forwards
+}
+.info{
+  margin-top:6px;font-size:14px;color:#999;
+  opacity:0;animation:fadeIn 0.6s ease 1s forwards
+}
+@keyframes bounce{
+  0%{transform:scale(0)}40%{transform:scale(1.15)}80%{transform:scale(0.95)}100%{transform:scale(1)}
+}
+@keyframes fadeIn{
+  from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}
+}
+</style>
+</head>
+<body>
+<div class="splash">
+  <div class="logo"></div>
+  <div class="appname">小轻学</div>
+  <div class="info">简约可爱写作学习助手</div>
+</div>
+
+<script>
+// 2.5秒后跳转到登录页
+setTimeout(()=>{
+  location.href = "login.html"
+},2500)
+</script>
+</body>
+</html>

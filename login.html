@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>登录 - 小轻学</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui}
+body{
+  background:linear-gradient(160deg,#f0f8ff 0%,#fff5f9 100%);
+  min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px
+}
+.login-box{
+  background:#fff;border-radius:24px;padding:40px 32px;
+  width:100%;max-width:380px;box-shadow:0 8px 24px rgba(0,0,0,0.06)
+}
+.title{
+  font-size:24px;text-align:center;margin-bottom:6px
+}
+.desc{
+  text-align:center;color:#888;margin-bottom:30px;font-size:14px
+}
+input{
+  width:100%;padding:14px 16px;border-radius:14px;border:1px solid #eee;
+  margin-bottom:16px;font-size:15px;transition:0.2s
+}
+input:focus{outline:none;border-color:#ffc1d1}
+button{
+  width:100%;padding:15px;border-radius:16px;border:none;
+  background:#ffe6f2;font-size:16px;cursor:pointer;transition:all 0.2s
+}
+button:hover{background:#ffd6e6}
+button:active{transform:scale(0.96)}
+</style>
+</head>
+<body>
+<div class="login-box">
+  <div class="title">欢迎回来</div>
+  <div class="desc">登录后开始你的写作学习</div>
+  <input type="text" placeholder="请输入学号/用户名">
+  <input type="password" placeholder="请输入密码">
+  <button id="loginBtn">登录</button>
+</div>
+
+<script>
+document.getElementById('loginBtn').onclick = function(){
+  // 简单模拟登录，直接跳主页
+  location.href = "home.html"
+}
+</script>
+</body>
+</html>
